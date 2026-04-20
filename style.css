@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+body{
+    background-image: url('artbrush.jpg');
+    background-size: cover;
+}
+#canvas{
+    background-color: white;
+    border: 3px solid black;
+    border-radius: 3px;
+    align-items: center;
+    width: 900px;
+    height: 550px;
+    position: fixed;
+    top:9%;
+    left:18%;
+}
+.navBar{
+    width: auto;
+    height: 40px;
+    position: fixed;
+    top: 90%;
+    left: 51%;
+    transform:translatex(-50%);
+    display:flex;
+    align-items: center;
+    background-color: burlywood;
+    border-radius: 10px;
+    border: 5px solid white;
+    transition: opacity 0.5s;
+}
+
+.message{
+    text-align: center;
+}
+
+.navBar div, button, input{
+    margin: 5px; 
+}
+
+.nav:hover{
+    cursor: pointer;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.color{
+    height: 30px;
+    width: 30px;
+    background-color: red;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.color:hover{
+    transform: scale(1.2);
+    transition-duration: 0.2s;
+}
+
+.color:nth-child(1){
+    background-color: red;
+}
+
+.color:nth-child(2){
+    background-color: orange;
+}
+
+.color:nth-child(3){
+    background-color: yellow;
+}
+
+.color:nth-child(4){
+    background-color: green;
+}
+
+.color:nth-child(5){
+    background-color: blue;
+}
+
+.color:nth-child(6){
+    background-color: purple;
+}
+
+.color:nth-child(7){
+    background-color: black;
+}
+
+.color:nth-child(8){
+    background-color: white;
+}
+
+.color:nth-child(9){
+    background-color: gray;
+}
+
+button{
+    height:30px;
+    width: 50px;
+    font-size: large;
+    border-radius: 4px;
+    border: solid transparent;
+}
+
+.clear{
+    background-color: rgba(255, 0, 0, 0.859);
+}
+
+.save{
+    background-color: lightgreen;
+}
+
+#ageInputID{
+    background: linear-gradient(to right, rgb(185, 41, 41) 25%, rgb(0, 0, 255) 50%, purple 80%);
+    height: 9px;
+    outline: none;
+    -webkit-appearance: none;
+    cursor: ew-resize;
+    border-radius: 10px;
+    border: 3px solid white;
+    accent-color: white;
+}
+
+#ageOutputID{
+    color: rgb(160, 20, 5);
+    font-weight: bold;
+    font-size: 15px;
+}
+
